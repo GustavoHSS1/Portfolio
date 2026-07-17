@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gustavo — Desenvolvedor</title>
+  <meta name="description" content="Portfólio de Gustavo — projetos, skills e contato.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <a href="#top" class="nav__logo">Gustavo</a>
+    <nav class="nav__links">
+      <a href="#sobre">sobre</a>
+      <a href="#projetos">projetos</a>
+      <a href="#skills">skills</a>
+      <a href="#contato">contato</a>
+    </nav>
+    <button class="nav__theme" id="themeToggle" aria-label="Alternar tema claro/escuro">◐</button>
+    <button class="nav__burger" id="burgerBtn" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="top" class="hero">
+    <div class="hero__terminal">
+      <div class="terminal__bar">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="terminal__title">bash — 80x24</span>
+      </div>
+      <div class="terminal__body">
+        <p><span class="prompt">visitante@web</span>:<span class="path">~</span>$ Gustavo</p>
+        <p id="typedName" class="typed">Gustavo</p>
+        <p><span class="prompt">visitante@web</span>:<span class="path">~</span>$ <span class="cursor">▍</span></p>
+      </div>
+    </div>
+
+    <h1 class="hero__title">Gustavo</h1>
+    <p class="hero__subtitle">Desenvolvedor(a) Front-end · Atualmente trabalho como aprendiz de TI na RioGrandense</p>
+    <div class="hero__cta">
+      <a href="#projetos" class="btn btn--primary">ver projetos</a>
+      <a href="#contato" class="btn btn--ghost">falar comigo</a>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre" class="section">
+    <span class="section__tag">// sobre</span>
+    <h2 class="section__title">Quem escreve este código</h2>
+    <p class="section__text">
+      Sou Gustavo, tenho 22 anos! <br> Atualmente trabalho como aprendiz de TI na RioGrandense, e estou buscando oportunidades para crescer no mercado de desenvolvimento web. Tenho experiência com HTML, CSS, JavaScript e React. 
+    </p>
+  </section>
+
+  <!-- ===== PROJETOS ===== -->
+  <section id="projetos" class="section">
+    <span class="section__tag">// projetos</span>
+    <h2 class="section__title">O que eu já construí</h2>
+
+    <div class="projects">
+      <article class="card">
+        <div class="card__head">
+          <h3>Lista de Tarefas</h3>
+          <span class="card__index">01</span>
+        </div>
+        <p>Descrição curta: uma aplicação simples para gerenciar tarefas diárias.</p>
+        <ul class="card__tags">
+          <li>HTML</li><li>CSS</li><li>JS</li><li>Firebase</li>
+        </ul>
+        <div class="card__links">
+          <a href="https://github.com/GustavoHSS1/listaDeTarefas" target="_blank" rel="noopener">código →</a>
+          <a href="https://gustavohss1.github.io/listaDeTarefas/" target="_blank" rel="noopener">ao vivo →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <h3>Petlife</h3>
+          <span class="card__index">02</span>
+        </div>
+        <p>Descrição curta: um site para divulgar serviços de pet care.</p>
+        <ul class="card__tags">
+          <li>HTML</li><li>CSS</li><li>JS</li>
+        </ul>
+        <div class="card__links">
+          <a href="https://github.com/GustavoHSS1/Petlife" target="_blank" rel="noopener">código →</a>
+          <a href="https://gustavohss1.github.io/PetLife/" target="_blank" rel="noopener">ao vivo →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <h3>Seal World</h3>
+          <span class="card__index">03</span>
+        </div>
+        <p>Descrição curta: Um site sobre focas.</p>
+        <ul class="card__tags">
+          <li>HTML</li><li>CSS</li>
+        </ul>
+        <div class="card__links">
+          <a href="https://github.com/GustavoHSS1/Seal-World" target="_blank" rel="noopener">código →</a>
+          <a href="https://gustavohss1.github.io/Seal-World/" target="_blank" rel="noopener">ao vivo →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section">
+    <span class="section__tag">// skills</span>
+    <h2 class="section__title">Com que eu trabalho</h2>
+    <div class="skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Git</span>
+      <span class="skill">React</span>
+      <span class="skill">Node.js</span>
+      <span class="skill">Firebase</span>
+      <span class="skill">Figma</span>
+      <span class="skill">Hardware</span>
+      <span class="skill">Instalação Office</span>
+      <span class="skill">Suporte Técnico</span>
+      <span class="skill">Formatação</span>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section id="contato" class="section section--contact">
+    <span class="section__tag">// contato</span>
+    <h2 class="section__title">Bora conversar?</h2>
+    <p class="section__text">Tô aberto a oportunidades, freelas e trocar ideia sobre projetos.</p>
+    <div class="contact__links">
+      <a href="mailto:gustavohnrqe713@gmail.com">email</a>
+      <a href="https://github.com/GustavoHSS1" target="_blank" rel="noopener">github</a>
+      <a href="https://www.linkedin.com/in/gustavo-henrique-566435390/" target="_blank" rel="noopener">linkedin</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>feito por Gustavo Henrique· <span id="year"></span></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
