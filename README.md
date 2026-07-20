@@ -4,7 +4,7 @@ Site pessoal de portfólio, desenvolvido em HTML, CSS e JavaScript puro, com tem
 
 ## Como visualizar meu portfólio
 
-🔗 https://github.com/GustavoHSS1/Portfolio
+🔗 https://gustavohss1.github.io/Portfolio/
 
 ## Sobre
 
