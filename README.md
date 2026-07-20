@@ -1,31 +1,36 @@
-# Meu Portfólio
+# Portfólio — Gustavo Henrique
 
-Site pessoal feito em HTML, CSS e JavaScript puro.
+Site pessoal de portfólio, desenvolvido em HTML, CSS e JavaScript puro, com tema visual inspirado em terminal.
 
-## Como usar
+## Como visualizar meu portfólio
 
-1. Edite `index.html` e troque os textos de placeholder (nome, projetos, links).
-2. Em `js/script.js`, troque a variável `nomeParaDigitar` pelo seu nome/usuário.
-3. Adicione suas imagens/ícones na pasta `assets/`.
-4. Abra `index.html` no navegador pra ver localmente.
+🔗 https://github.com/GustavoHSS1/Portfolio
 
-## Como publicar no GitHub Pages
+## Sobre
 
-1. Crie um repositório no GitHub (pode ser `seu-usuario.github.io` pra ficar na raiz, ou qualquer nome).
-2. Suba os arquivos:
+Aprendiz de TI na RioGrandense, em busca de oportunidades no mercado de desenvolvimento web. Este portfólio reúne meus projetos, skills e formas de contato.
+
+## Projetos em destaque
+
+- **Lista de Tarefas** — app de gerenciamento de tarefas com Firebase (Auth + Firestore)
+- **Petlife** — site para divulgação de serviços de pet care
+- **Seal World** — site sobre focas
+
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Como rodar localmente
+
+1. Clone o repositório:
    ```
-   git init
-   git add .
-   git commit -m "primeiro commit do portfólio"
-   git branch -M main
-   git remote add origin https://github.com/seu-usuario/nome-do-repo.git
-   git push -u origin main
+   git clone https://github.com/GustavoHSS1/Portfolio.git
    ```
-3. No repositório: **Settings → Pages → Branch: main → Save**.
-4. Em alguns minutos o site fica no ar em `https://seu-usuario.github.io/nome-do-repo`
-   (ou `https://seu-usuario.github.io` se você usou esse nome de repositório).
+2. Abra o arquivo `index.html` no navegador.
 
-## Estrutura
+## Estrutura do projeto
 
 ```
 portfolio/
@@ -35,3 +40,8 @@ portfolio/
 ├── assets/
 └── README.md
 ```
+
+## Contato
+
+- GitHub: [github.com/GustavoHSS1](https://github.com/GustavoHSS1)
+- LinkedIn: [linkedin.com/in/gustavo-henrique-566435390](https://www.linkedin.com/in/gustavo-henrique-566435390/)
